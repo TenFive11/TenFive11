@@ -1,7 +1,7 @@
 # Joshua Endsley Klein — `thunk inc.`
 
 Principal Researcher & Architect · **Triple Dog Dare LLC DBA `thunk inc.`** · Vilas, NC  
-[ORCID 0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930) · [Zenodo Golden Record (DOI 10.5281/zenodo.21508693)](https://zenodo.org/records/21508693) · [Substack](https://joshuaendsleyklein.substack.com/) · Licensing: `thunk23@gmail.com`
+[ORCID 0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930) · [Zenodo Golden Record (DOI 10.5281/zenodo.21508693)](https://zenodo.org/records/21508693) · [Substack](https://joshuaendsleyklein.substack.com/) · [LinkedIn](https://www.linkedin.com/in/joshua-endsley-klein/) · Licensing: `thunk23@gmail.com`
 
 ---
 
