@@ -12,7 +12,7 @@ All commercial code repositories are licensed by **Triple Dog Dare LLC DBA `thun
 | Tier | Repositories | Commercial | Enterprise | OEM Floor |
 | :--- | :--- | :---: | :---: | :---: |
 | **Flagship** | [`RGT`](https://github.com/TenFive11/RGT) | $45,000 | $135,000 | $200,000 |
-| **Tier A** | [`Brigade`](https://github.com/TenFive11/Brigade) (storefront), [`Novelty`](https://github.com/TenFive11/Novelty) | $35,000 | $100,000 | $150,000 |
+| **Tier A** | [`Brigade`](https://github.com/TenFive11/Brigade) (storefront), [`Novelty`](https://github.com/TenFive11/Novelty), [`Pain`](https://github.com/TenFive11/Pain) | $35,000 | $100,000 | $150,000 |
 | **Tier B** | [`ISA-EME-Companion-Corpus`](https://github.com/TenFive11/ISA-EME-Companion-Corpus), [`ISA-Living-Manifold-Ledger-Restricted`](https://github.com/TenFive11/ISA-Living-Manifold-Ledger-Restricted), [`Woven-Whale-Quantum-Ledger`](https://github.com/TenFive11/Woven-Whale-Quantum-Ledger), [`Woven-Ledger`](https://github.com/TenFive11/Woven-Ledger), [`Universal-Concord`](https://github.com/TenFive11/Universal-Concord), [`Colony-Clean-Design`](https://github.com/TenFive11/Colony-Clean-Design) | $15,000 | $45,000 | $80,000 |
 
 For licensing inquiries, OEM terms, or institutional evaluation: **`thunk23@gmail.com`**
