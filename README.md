@@ -27,8 +27,8 @@ Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
 
 ## Public Research & Proof Records (Non-Commercial)
 
-- [`Madison-Refutation`](https://github.com/TenFive11/Madison-Refutation) — DOI `10.5281/zenodo.25758388`
-- [`Manifest-Best`](https://github.com/TenFive11/Manifest-Best) — DOI `10.5281/zenodo.25757881`
+- [`Madison-Refutation`](https://github.com/TenFive11/Madison-Refutation) — DOI `10.5281/zenodo.25797065`
+- [`Manifest-Best`](https://github.com/TenFive11/Manifest-Best) — DOI `10.5281/zenodo.25797146`
 - [`Give-It-Back`](https://github.com/TenFive11/Give-It-Back) — DOI `10.5281/zenodo.25646027`
 - [`The-Ghost-of-US-Proof-Record`](https://github.com/TenFive11/The-Ghost-of-US-Proof-Record) — cryptographic proof record
 
@@ -37,5 +37,5 @@ Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
 ## Cryptographic & Academic Provenance
 
 - **ORCID:** [`0009-0005-3361-6930`](https://orcid.org/0009-0005-3361-6930)
-- **Zenodo DOIs:** ISA Golden Record (`10.5281/zenodo.21508693`), RGT (`10.5281/zenodo.25758612`), Woven-Whale (`10.5281/zenodo.25759683`), Colony-Clean-Design (`10.5281/zenodo.25758507`), Madison-Refutation (`10.5281/zenodo.25758388`), Manifest-Best (`10.5281/zenodo.25757881`), Give It Back (`10.5281/zenodo.25646027`)
+- **Zenodo DOIs:** ISA Golden Record (`10.5281/zenodo.21508693`), RGT (`10.5281/zenodo.25758612`), Woven-Whale (`10.5281/zenodo.25759683`), Colony-Clean-Design (`10.5281/zenodo.25758507`), Madison-Refutation (`10.5281/zenodo.25797065`), Manifest-Best (`10.5281/zenodo.25797146`), Give It Back (`10.5281/zenodo.25646027`)
 - **Bitcoin OpenTimestamps:** Confirmed on Bitcoin blocks `982103`, `982104`, `982113`, and `982146` (`.ots.base64` proofs included in each repository's `proofs/` directory).
