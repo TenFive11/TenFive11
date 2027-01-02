@@ -5,19 +5,34 @@ Principal Researcher & Architect · **Triple Dog Dare LLC DBA Thunk** · 919 Hay
 
 ---
 
-## Thunk Cloud hosted services
+## Thunk Cloud — five hosted services
 
-Thunk Cloud, offered by **Triple Dog Dare LLC DBA Thunk**, runs five hosted services:
+Thunk Cloud is offered by **Triple Dog Dare LLC DBA Thunk**. Use the hosted APIs or purchase a commercial software license.
 
-| Service | What it does | Hosted service | Commercial license |
-| --- | --- | --- | --- |
-| Thunk RGT Cloud | Exact algebra, topology and conflicting-evidence analysis | [Open service](https://thunk-rgt.pages.dev/) | [Buy a license](https://thunk-rgt.pages.dev/license) |
-| Thunk Concord Validator Cloud | Validation against Universal Concord rules, with sealed receipts | [Open service](https://thunk-concord.pages.dev/) | [Buy a license](https://thunk-concord.pages.dev/license) |
-| Thunk Novelty Cloud | Research simulations of novelty, emergence and regime change | [Open service](https://thunk-novelty.pages.dev/) | [Buy a license](https://thunk-novelty.pages.dev/license) |
-| Thunk Brigade Monitor Cloud | Deterministic anomaly detection for numeric series | [Open service](https://thunk-brigade.pages.dev/) | [Buy a license](https://thunk-brigade.pages.dev/license) |
-| Thunk Woven Whale Verification Cloud | Conformance and regression checks for ledger witnesses | [Open service](https://thunk-woven.pages.dev/) | [Buy a license](https://thunk-woven.pages.dev/license) |
+| Hosted service | What it does | License page |
+| --- | --- | --- |
+| [RGT Cloud](https://thunk-rgt.pages.dev/) | Exact algebra, topology and analysis of conflicting evidence | [RGT licenses](https://thunk-rgt.pages.dev/license) |
+| [Concord Validator Cloud](https://thunk-concord.pages.dev/) | Checks against Universal Concord rules, with sealed receipts | [Concord licenses](https://thunk-concord.pages.dev/license) |
+| [Novelty Cloud](https://thunk-novelty.pages.dev/) | Research simulations of novelty, emergence and regime change | [Novelty licenses](https://thunk-novelty.pages.dev/license) |
+| [Brigade Monitor Cloud](https://thunk-brigade.pages.dev/) | Deterministic anomaly detection in numeric series | [Brigade licenses](https://thunk-brigade.pages.dev/license) |
+| [Woven Whale Verification Cloud](https://thunk-woven.pages.dev/) | Conformance and regression checks for ledger witnesses | [Woven Whale licenses](https://thunk-woven.pages.dev/license) |
 
-Hosted subscriptions are coming soon. Commercial licenses can be purchased now.
+### Buy a commercial license now
+
+- [RGT Commercial — $45,000 USD](https://www.paypal.com/ncp/payment/PLB-HFCACEXLT3R6)
+- Tier A (Brigade, Novelty, Pain): [Commercial — $35,000 USD](https://www.paypal.com/ncp/payment/PLB-F5ULNG8X68HZ) · [Enterprise — $100,000 USD](https://www.paypal.com/ncp/payment/PLB-57CF2BD4NFN6)
+- Tier B (ISA, Woven, Universal Concord, Colony): [Commercial — $15,000 USD](https://www.paypal.com/ncp/payment/PLB-3XC3DWYX6YRH) · [Enterprise — $45,000 USD](https://www.paypal.com/ncp/payment/PLB-NJBS4MNHBFC5) · [OEM — $80,000 USD](https://www.paypal.com/ncp/payment/PLB-M5LV5FXPPJVU)
+- Annual maintenance: [Commercial — $8,000 USD](https://www.paypal.com/ncp/payment/PLB-2UY4HA8P5WE9) · [Enterprise — $20,000 USD](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E)
+
+### Request an invoice for higher tiers
+
+- [RGT Enterprise — $135,000 USD](https://thunk-rgt.pages.dev/license?invoice=rgt-enterprise#invoice-request)
+- [RGT OEM — $200,000 USD](https://thunk-rgt.pages.dev/license?invoice=rgt-oem#invoice-request)
+- [Tier A OEM — $150,000 USD](https://thunk-novelty.pages.dev/license?invoice=a-oem#invoice-request)
+
+Triple Dog Dare LLC DBA Thunk issues these invoices manually after receiving a request. Requesting an invoice does not charge you. In addition to the license fee and any maintenance fee, commercial licensees pay an annual royalty of 3% of revenue derived from the code if the licensee's total annual revenue is under $1,000,000 USD, or 5% if it is $1,000,000 USD or more. Prices are fixed; there are no discounts. Hosted subscriptions are coming soon.
+
+Backup invoice request form: https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/
 
 ## Commercial Software Licensing (Triple Dog Dare LLC DBA Thunk)
 
