@@ -5,6 +5,20 @@ Principal Researcher & Architect · **Triple Dog Dare LLC DBA Thunk** · Vilas, 
 
 ---
 
+## Thunk Cloud hosted services
+
+Thunk Cloud, offered by **Triple Dog Dare LLC DBA Thunk**, runs five hosted services:
+
+| Service | What it does | Hosted service | Commercial license |
+| --- | --- | --- | --- |
+| Thunk RGT Cloud | Exact algebra, topology and conflicting-evidence analysis | [Open service](https://thunk-rgt.pages.dev/) | [Buy a license](https://thunk-rgt.pages.dev/license) |
+| Thunk Concord Validator Cloud | Validation against Universal Concord rules, with sealed receipts | [Open service](https://thunk-concord.pages.dev/) | [Buy a license](https://thunk-concord.pages.dev/license) |
+| Thunk Novelty Cloud | Research simulations of novelty, emergence and regime change | [Open service](https://thunk-novelty.pages.dev/) | [Buy a license](https://thunk-novelty.pages.dev/license) |
+| Thunk Brigade Monitor Cloud | Deterministic anomaly detection for numeric series | [Open service](https://thunk-brigade.pages.dev/) | [Buy a license](https://thunk-brigade.pages.dev/license) |
+| Thunk Woven Whale Verification Cloud | Conformance and regression checks for ledger witnesses | [Open service](https://thunk-woven.pages.dev/) | [Buy a license](https://thunk-woven.pages.dev/license) |
+
+Hosted subscriptions are coming soon. Commercial licenses can be purchased now.
+
 ## Commercial Software Licensing (Triple Dog Dare LLC DBA Thunk)
 
 All commercial code repositories are licensed by **Triple Dog Dare LLC DBA Thunk** under strict no-discount terms, with flat annual maintenance (**$8,000 Commercial** / **$20,000 Enterprise**) plus yearly gross-revenue royalties for all Commercial, Enterprise, and OEM licenses.
@@ -19,7 +33,7 @@ All commercial code repositories are licensed by **Triple Dog Dare LLC DBA Thunk
 
 Buy commercial licenses through the PayPal links above. Buyers must enter their legal company name at checkout. At checkout, enter your legal company name and name the repository in the memo. Prices may rise with demand; the price at checkout applies.
 
-For RGT Enterprise ($135,000 USD), RGT OEM ($200,000 USD), Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA Thunk.** Licensing and payment are fully automated, with no negotiation and no calls.
+For [RGT Enterprise, $135,000 USD](https://thunk-rgt.pages.dev/license?invoice=rgt-enterprise#invoice-request), [RGT OEM, $200,000 USD](https://thunk-rgt.pages.dev/license?invoice=rgt-oem#invoice-request), [Tier A OEM, $150,000 USD](https://thunk-novelty.pages.dev/license?invoice=a-oem#invoice-request), **Triple Dog Dare LLC DBA Thunk** issues a PayPal invoice manually after receiving an invoice request through the linked license page. Requesting an invoice does not charge you. Annual maintenance can be purchased through the [maintenance options](https://thunk-rgt.pages.dev/license), or requested by emailing joshua.endsley.klein@gmail.com for a manual invoice. Yearly revenue royalties are invoiced manually by **Triple Dog Dare LLC DBA Thunk**.
 
 **Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
 
